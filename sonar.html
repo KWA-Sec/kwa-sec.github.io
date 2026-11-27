@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>SONAR · KWA//SEC</title>
+<meta name="description" content="KWA — 몰카 탐지, 홈캠·IP카메라 보안 점검, 월패드 점검, CCTV 설치, 그리고 매주 업데이트되는 생활 보안 팁.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="index.html">KWA<span>//SEC</span></a>
+  <nav>
+    <a href="tips.html">보안 팁</a>
+    <a href="services.html">서비스</a>
+    <a href="sonar.html" class="on" aria-current="page">SONAR</a>
+    <a href="contact.html">문의하기</a>
+  </nav>
+</header>
+
+<main class="section page sonar">
+  <p class="eyebrow">KWA ORIGINAL · 출시 준비 중</p>
+  <h2 class="sonar-title">SONAR</h2>
+  <p class="lead left">집 네트워크를 24시간 지켜보는 작은 고래.<br>KWA가 직접 설계하고 만드는 방어형 네트워크 감시 디바이스입니다.</p>
+
+  <section class="block">
+    <h3 class="sub"><span class="num">//</span> SONAR가 하는 일</h3>
+    <div class="grid">
+      <article class="card"><h3>낯선 접속 감지</h3><p>우리 집 와이파이에 처음 보는 기기가 붙거나, 외부에서 접속을 시도하면 바로 알아챕니다.</p></article>
+      <article class="card"><h3>홈캠·웹캠 감시</h3><p>집 안 카메라에 누군가 접속하는 움직임을 지켜보고, 이상하면 화면으로 알려줍니다.</p></article>
+      <article class="card"><h3>24시간 상시 동작</h3><p>컴퓨터를 켜둘 필요 없이, 전원만 꽂아두면 혼자서 밤낮으로 네트워크를 살핍니다.</p></article>
+    </div>
+  </section>
+
+  <section class="block">
+    <h3 class="sub"><span class="num">//</span> 화면 구성</h3>
+    <ol class="flow">
+      <li><b>얼굴</b><span>SONAR의 눈. 네트워크 상태에 따라 표정이 바뀝니다.</span></li>
+      <li><b>상태창</b><span>연결된 기기 수, 최근 감지 기록을 확인합니다.</span></li>
+      <li><b>시계</b><span>인터넷 시간에 맞춰 자동으로 맞춰지는 시계·날짜.</span></li>
+    </ol>
+    <p class="muted small">화면을 터치할 때마다 얼굴 → 상태창 → 시계 순서로 넘어갑니다.</p>
+  </section>
+
+  <section class="block">
+    <h3 class="sub"><span class="num">//</span> 설치는 3단계</h3>
+    <ol class="steps">
+      <li>전원 연결</li>
+      <li>집 와이파이 연결</li>
+      <li>끝. 이제 SONAR가 지켜봅니다.</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <h3 class="sub"><span class="num">//</span> 지키는 기기도 안전해야 하니까</h3>
+    <ul class="checks">
+      <li>보안 부팅 — 정품 펌웨어만 실행됩니다.</li>
+      <li>펌웨어 암호화 — 기기를 뜯어 데이터를 빼내도 읽을 수 없습니다.</li>
+      <li>디버그 포트 차단 — 하드웨어를 통한 침투 경로를 막았습니다.</li>
+      <li>자동 복구 — 오류로 멈추면 스스로 다시 시작합니다.</li>
+      <li>입력 검증 — 비정상적인 네트워크 데이터에 흔들리지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h3 class="sub"><span class="num">//</span> 이런 분께 추천합니다</h3>
+    <ul class="checks">
+      <li>집에 홈캠·웹캠을 쓰고 있는데 누가 볼까 불안한 분</li>
+      <li>혼자 사는 분, 어르신이나 가족을 위한 집</li>
+      <li>작은 가게·사무실의 와이파이를 지켜보고 싶은 분</li>
+    </ul>
+  </section>
+
+  <section class="block note">
+    <p><b>제품 사진은 공개하지 않습니다.</b><br><span class="muted">SONAR는 KWA가 직접 설계·제작하는 제품으로, 외관과 내부 구성은 실물로만 보여드립니다. 출장 점검 시 직접 확인하실 수 있습니다.</span></p>
+    <a class="btn primary" href="contact.html">출시 알림 · 구매 문의</a>
+  </section>
+</main>
+
+<footer class="foot">© <span id="year"></span> Kosmic Whale Archive · made by TJ</footer>
+<script src="app.js"></script>
+</body>
+</html>

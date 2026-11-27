@@ -14,10 +14,19 @@ a{color:inherit;text-decoration:none}
 .nav nav a{margin-left:22px;color:var(--muted);font-size:.95rem}
 .nav nav a:hover{color:var(--text)}
 
-.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 6vw}
-.whale{width:min(420px,80vw);color:var(--cyan);filter:drop-shadow(0 0 12px #5ce1e655);animation:float 7s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-.eyebrow{margin-top:18px;letter-spacing:.35em;font-size:.8rem;color:var(--violet)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 6vw}
+.whale{height:min(42vh,400px);max-width:88vw;color:var(--cyan);overflow:visible}
+.whale .rings circle{stroke-width:2;opacity:.22}
+.whale .ping{stroke-width:3;opacity:0;transform-box:view-box;transform-origin:420px 264px;animation:ping 4.5s ease-out infinite}
+.whale .ping.d1{animation-delay:1.5s}
+.whale .ping.d2{animation-delay:3s}
+@keyframes ping{0%{transform:scale(.15);opacity:.75}100%{transform:scale(1.05);opacity:0}}
+.whale .body{filter:drop-shadow(0 0 8px #5ce1e6aa)}
+.whale .fill{fill:#06141c;fill-opacity:.85}
+.whale .mesh{stroke-width:2;opacity:.75}
+.whale .edge{stroke-width:6}
+.whale .nodes{filter:drop-shadow(0 0 4px #5ce1e6)}
+.eyebrow{margin-top:4px;letter-spacing:.35em;font-size:.8rem;color:var(--violet)}
 h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.25;margin:10px 0 16px}
 .lead{color:var(--muted);max-width:560px}
 .cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
@@ -49,7 +58,7 @@ h2{font-size:1.6rem;margin-bottom:26px}
 
 .foot{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0 50px;border-top:1px solid var(--line)}
 @media (max-width:560px){.nav nav a{margin-left:14px}}
-@media (prefers-reduced-motion:reduce){.whale{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.whale .ping{animation:none}html{scroll-behavior:auto}}
 
 /* ===== 멀티 페이지 ===== */
 .hero.full{min-height:calc(100vh - 54px);padding-bottom:60px}
@@ -63,3 +72,29 @@ h2{font-size:1.6rem;margin-bottom:26px}
 .link{color:var(--cyan)}
 .link:hover{text-decoration:underline}
 .small{font-size:.9rem;margin-bottom:20px}
+
+/* ===== SONAR 페이지 ===== */
+.sonar .eyebrow{margin:0 0 6px}
+.sonar-title{font-size:clamp(2.6rem,8vw,4.4rem);letter-spacing:.3em;color:var(--cyan);text-shadow:0 0 24px #5ce1e688;margin-bottom:10px}
+.lead.left{max-width:640px}
+.block{margin-top:60px}
+.sub{font-size:1.2rem;margin-bottom:18px}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:f}
+.flow li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;counter-increment:f}
+.flow li::before{content:"0" counter(f);display:block;color:var(--cyan);font-family:ui-monospace,Consolas,monospace;font-size:.85rem;margin-bottom:4px}
+.flow b{display:block;margin-bottom:4px}
+.flow span{color:var(--muted);font-size:.95rem}
+.flow+.small{margin-top:12px}
+.steps{list-style:none;display:flex;gap:12px;flex-wrap:wrap;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:10px 20px 10px 14px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cyan);color:#041018;font-weight:700;font-size:.85rem;margin-right:10px}
+.checks{list-style:none;display:grid;gap:10px}
+.checks li{padding-left:28px;position:relative;color:var(--text)}
+.checks li::before{content:"";position:absolute;left:4px;top:.62em;width:10px;height:10px;border:2px solid var(--cyan);border-radius:50%}
+.note{background:linear-gradient(135deg,#10203a,#151033);border:1px solid #5ce1e655;border-radius:16px;padding:26px}
+.note p{margin-bottom:18px}
+a.card{display:block}
+a.card:hover{border-color:var(--cyan)}
+.more{display:inline-block;margin-top:8px;color:var(--cyan);font-size:.88rem}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+@media (min-width:700px){.grid.two{grid-template-columns:1fr 1fr}}

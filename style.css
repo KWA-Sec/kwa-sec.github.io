@@ -57,7 +57,7 @@ h2{font-size:1.6rem;margin-bottom:26px}
 .nav nav a.on{color:var(--cyan)}
 .cta.left{justify-content:flex-start;margin-top:32px}
 .contact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;max-width:560px}
-.contact dl{display:grid;grid-template-columns:110px 1fr;row-gap:14px;margin-bottom:22px}
+.contact dl{display:grid;grid-template-columns:110px 1fr;row-gap:14px}
 .contact dt{color:var(--muted);font-size:.92rem}
 .contact dd{font-weight:600}
 .link{color:var(--cyan)}

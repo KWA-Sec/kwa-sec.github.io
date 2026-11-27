@@ -13,19 +13,17 @@
 <canvas id="stars" aria-hidden="true"></canvas>
 
 <header class="nav">
-  <a class="brand" href="#top">KWA<span>//SEC</span></a>
+  <a class="brand" href="index.html">KWA<span>//SEC</span></a>
   <nav>
-    <a href="#services">서비스</a>
-    <a href="#tips">보안 팁</a>
-    <a href="#contact">문의</a>
+    <a href="tips.html">보안 팁</a>
+    <a href="services.html">서비스</a>
+    <a href="contact.html">문의하기</a>
   </nav>
 </header>
 
-<main id="top">
-  <!-- ===== HERO ===== -->
-  <section class="hero">
-    <!-- 임시 로우폴리 고래: 완성된 KWA 로고가 나오면 이 SVG를 교체 -->
-    <svg class="whale" viewBox="0 0 400 200" role="img" aria-label="KWA 우주 고래">
+<main class="hero full">
+  <!-- 임시 로우폴리 고래: 완성된 KWA 로고가 나오면 이 SVG를 교체 -->
+  <svg class="whale" viewBox="0 0 400 200" role="img" aria-label="KWA 우주 고래">
       <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
         <polygon points="18,102 60,80 120,70 200,72 270,85 320,100 350,110 375,94 396,78 386,110 396,142 372,124 350,118 300,126 230,136 150,136 90,126 45,113"/>
         <polyline points="18,102 90,126 60,80 150,136 120,70 230,136 200,72 300,126 270,85 350,118 320,100"/>
@@ -40,46 +38,14 @@
         <circle cx="396" cy="142" r="2.4"/><circle cx="104" cy="184" r="2.4"/><circle cx="45" cy="104" r="3"/>
       </g>
     </svg>
-    <p class="eyebrow">KOSMIC WHALE ARCHIVE</p>
-    <h1>보이지 않는 위협을<br>찾아내는 보안 파트너</h1>
-    <p class="lead">몰카 탐지부터 홈캠·월패드 보안 점검까지.<br>현장 CCTV 경력을 바탕으로 집과 가게를 직접 점검해 드립니다.</p>
-    <div class="cta">
-      <a class="btn primary" href="#contact">점검 문의하기</a>
-      <a class="btn" href="#tips">오늘의 보안 팁</a>
-    </div>
-  </section>
-
-  <!-- ===== SERVICES ===== -->
-  <section id="services" class="section">
-    <h2><span class="num">01</span> 서비스</h2>
-    <div class="grid">
-      <article class="card"><h3>몰카 탐지</h3><p>렌즈 반사·RF·Wi-Fi 스캔으로 숨겨진 카메라를 찾습니다.</p></article>
-      <article class="card"><h3>IP카메라·홈캠 점검</h3><p>외부인이 내 홈캠·웹캠에 접속할 수 있는지 진단합니다.</p></article>
-      <article class="card"><h3>월패드 보안 점검</h3><p>아파트 월패드의 해킹 위험 요소를 확인하고 조치 방법을 안내합니다.</p></article>
-      <article class="card"><h3>CCTV·홈캠 설치</h3><p>처음부터 안전하게 설정된 CCTV·홈캠을 설치해 드립니다.</p></article>
-      <article class="card accent"><h3>SONAR</h3><p>집 네트워크를 24시간 지켜보는 KWA 자체 제작 감시 디바이스.</p></article>
-    </div>
-  </section>
-
-  <!-- ===== TIPS (tips.json에서 자동으로 불러옴) ===== -->
-  <section id="tips" class="section">
-    <h2><span class="num">02</span> 보안 팁</h2>
-    <article id="tip-today" class="today" hidden>
-      <p class="tag">오늘의 팁 · <time></time></p>
-      <h3></h3>
-      <p class="body"></p>
-    </article>
-    <div id="tip-filters" class="filters" role="tablist" aria-label="분류"></div>
-    <div id="tip-list" class="tiplist"></div>
-    <p id="tip-error" class="muted" hidden>팁을 불러오지 못했습니다.</p>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section">
-    <h2><span class="num">03</span> 문의</h2>
-    <p class="muted">연락 방법은 준비 중입니다.</p>
-    <!-- 예: <a class="btn primary" href="https://instagram.com/계정">인스타그램 DM</a> -->
-  </section>
+  <p class="eyebrow">KOSMIC WHALE ARCHIVE</p>
+  <h1>보이지 않는 위협을<br>찾아내는 보안 파트너</h1>
+  <p class="lead">몰카 탐지부터 홈캠·월패드 보안 점검까지.<br>현장 CCTV 경력을 바탕으로 집과 가게를 직접 점검해 드립니다.</p>
+  <div class="cta">
+    <a class="btn primary" href="tips.html">오늘의 보안 팁</a>
+    <a class="btn" href="services.html">서비스</a>
+    <a class="btn" href="contact.html">문의하기</a>
+  </div>
 </main>
 
 <footer class="foot">© <span id="year"></span> Kosmic Whale Archive · made by TJ</footer>

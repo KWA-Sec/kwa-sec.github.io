@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>보안 팁 · KWA//SEC</title>
+<meta name="description" content="KWA — 몰카 탐지, 홈캠·IP카메라 보안 점검, 월패드 점검, CCTV 설치, 그리고 매주 업데이트되는 생활 보안 팁.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="index.html">KWA<span>//SEC</span></a>
+  <nav>
+    <a href="tips.html" class="on" aria-current="page">보안 팁</a>
+    <a href="services.html">서비스</a>
+    <a href="contact.html">문의하기</a>
+  </nav>
+</header>
+
+<main class="section page">
+  <h2><span class="num">01</span> 보안 팁</h2>
+  <article id="tip-today" class="today" hidden>
+    <p class="tag">오늘의 팁 · <time></time></p>
+    <h3></h3>
+    <p class="body"></p>
+  </article>
+  <div id="tip-filters" class="filters" role="tablist" aria-label="분류"></div>
+  <div id="tip-list" class="tiplist"></div>
+  <p id="tip-error" class="muted" hidden>팁을 불러오지 못했습니다.</p>
+</main>
+
+<footer class="foot">© <span id="year"></span> Kosmic Whale Archive · made by TJ</footer>
+<script src="app.js"></script>
+</body>
+</html>

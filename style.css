@@ -50,3 +50,16 @@ h2{font-size:1.6rem;margin-bottom:26px}
 .foot{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0 50px;border-top:1px solid var(--line)}
 @media (max-width:560px){.nav nav a{margin-left:14px}}
 @media (prefers-reduced-motion:reduce){.whale{animation:none}html{scroll-behavior:auto}}
+
+/* ===== 멀티 페이지 ===== */
+.hero.full{min-height:calc(100vh - 54px);padding-bottom:60px}
+.page{min-height:calc(100vh - 140px);padding-top:56px}
+.nav nav a.on{color:var(--cyan)}
+.cta.left{justify-content:flex-start;margin-top:32px}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;max-width:560px}
+.contact dl{display:grid;grid-template-columns:110px 1fr;row-gap:14px;margin-bottom:22px}
+.contact dt{color:var(--muted);font-size:.92rem}
+.contact dd{font-weight:600}
+.link{color:var(--cyan)}
+.link:hover{text-decoration:underline}
+.small{font-size:.9rem;margin-bottom:20px}

@@ -37,6 +37,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // 모든 텍스트는 textContent로만 넣음 (HTML 주입 방지)
 (async function tips() {
   const listEl = document.getElementById('tip-list');
+  if (!listEl) return; // 팁 페이지가 아니면 건너뜀
   const filterEl = document.getElementById('tip-filters');
   let tips;
   try {

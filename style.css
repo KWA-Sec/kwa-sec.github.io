@@ -15,17 +15,17 @@ a{color:inherit;text-decoration:none}
 .nav nav a:hover{color:var(--text)}
 
 .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 6vw}
-.whale{height:min(42vh,400px);max-width:88vw;color:var(--cyan);overflow:visible}
-.whale .rings circle{stroke-width:2;opacity:.22}
-.whale .ping{stroke-width:3;opacity:0;transform-box:view-box;transform-origin:420px 264px;animation:ping 4.5s ease-out infinite}
-.whale .ping.d1{animation-delay:1.5s}
-.whale .ping.d2{animation-delay:3s}
-@keyframes ping{0%{transform:scale(.15);opacity:.75}100%{transform:scale(1.05);opacity:0}}
+.whale{height:min(40vh,380px);max-width:88vw;color:var(--cyan);overflow:visible;position:relative;z-index:0}
+.whale .ping{stroke-width:2;vector-effect:non-scaling-stroke;opacity:0;transform-box:view-box;transform-origin:556px 350px;animation:ping 6s linear infinite}
+.whale .ping.p1{animation-delay:1.5s}
+.whale .ping.p2{animation-delay:3s}
+.whale .ping.p3{animation-delay:4.5s}
+@keyframes ping{0%{transform:scale(.08);opacity:0}8%{opacity:.55}100%{transform:scale(1);opacity:0}}
 .whale .body{filter:drop-shadow(0 0 8px #5ce1e6aa)}
 .whale .fill{fill:#06141c;fill-opacity:.85}
-.whale .mesh{stroke-width:2;opacity:.75}
-.whale .edge{stroke-width:6}
-.whale .nodes{filter:drop-shadow(0 0 4px #5ce1e6)}
+.whale .mesh{stroke-width:2.5;opacity:.75}
+.whale .edge{stroke-width:7}
+.whale .nodes{filter:drop-shadow(0 0 5px #5ce1e6)}
 .eyebrow{margin-top:4px;letter-spacing:.35em;font-size:.8rem;color:var(--violet)}
 h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.25;margin:10px 0 16px}
 .lead{color:var(--muted);max-width:560px}
@@ -98,3 +98,5 @@ a.card:hover{border-color:var(--cyan)}
 .more{display:inline-block;margin-top:8px;color:var(--cyan);font-size:.88rem}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 @media (min-width:700px){.grid.two{grid-template-columns:1fr 1fr}}
+.hero.full{overflow:hidden}
+.hero > :not(.whale){position:relative;z-index:1}

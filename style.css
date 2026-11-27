@@ -17,9 +17,9 @@ a{color:inherit;text-decoration:none}
 .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 6vw}
 .whale{height:min(40vh,380px);max-width:88vw;color:var(--cyan);overflow:visible;position:relative;z-index:0}
 .whale .ping{stroke-width:2;vector-effect:non-scaling-stroke;opacity:0;transform-box:view-box;transform-origin:556px 350px;animation:ping 7.2s linear infinite}
-.whale .ping.p0{animation-delay:1.5s}
-.whale .ping.p1{animation-delay:3.9s}
-.whale .ping.p2{animation-delay:6.3s}
+.whale .ping.p0{animation-delay:1s}
+.whale .ping.p1{animation-delay:3.4s}
+.whale .ping.p2{animation-delay:5.8s}
 @keyframes ping{0%{transform:scale(.05);opacity:0}6%{opacity:.6}70%{opacity:.25}100%{transform:scale(1);opacity:0}}
 .whale .body{filter:drop-shadow(0 0 8px #5ce1e6aa)}
 .whale .fill{fill:#06141c;fill-opacity:.85}
@@ -58,7 +58,7 @@ h2{font-size:1.6rem;margin-bottom:26px}
 
 .foot{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0 50px;border-top:1px solid var(--line)}
 @media (max-width:560px){.nav nav a{margin-left:14px}}
-@media (prefers-reduced-motion:reduce){.whale .ping{animation-duration:14.4s}.whale .ping.p1{animation-delay:6.3s}.whale .ping.p2{animation-delay:11.1s}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.whale .ping{animation-duration:14.4s}.whale .ping.p1{animation-delay:5.8s}.whale .ping.p2{animation-delay:10.6s}html{scroll-behavior:auto}}
 
 /* ===== 멀티 페이지 ===== */
 .hero.full{min-height:calc(100vh - 54px);padding-bottom:60px}
